@@ -87,5 +87,5 @@ CHECK_INTERVAL=60
 Feel free to fork and pull request! This project is licensed under the **MIT License**.
 
 <p align="center">
-  MADE BY <strong>EnzoNotNice</strong>
+  Made By <strong>Enzo Targaryen</strong>
 </p>
