@@ -1,6 +1,6 @@
 
 
-<h1 align="center">🛡️ EnzoQuests v2</h1>
+<h1 align="center">EnzoQuests v2</h1>
 
 <p align="center">
   <strong>The Ultimate Proactive Discord Quest Tracker & Broadcaster</strong>
